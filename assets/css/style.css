@@ -21,67 +21,42 @@
 
 
 
-/* ===== Profile Card Image & Text Fix ===== */
-
 .profile-card {
     display: flex;
     flex-direction: column;
-    gap: 14px;
-    box-sizing: border-box;
-}
-
-.profile-top {
-    flex-shrink: 0;
-    position: relative;
-    z-index: 2;
+    overflow: hidden;
 }
 
 .profile-photo {
-    position: relative;
-    z-index: 1;
-    width: 100%;
     flex: 1;
     min-height: 0;
+    width: 100%;
     overflow: hidden;
-    border-radius: 12px;
-    border: 1px solid rgba(159, 178, 255, 0.25);
 }
 
 .profile-photo img {
-    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center 25%;
+    display: block;
 }
 
 .profile-bottom {
     position: relative;
-    bottom: auto;
-    left: auto;
-    right: auto;
     flex-shrink: 0;
-    padding-top: 14px;
-    border-top: 1px solid var(--line);
-    min-height: 48px;
-    color: var(--ink);
-    z-index: 2;
+    padding: 15px 0 5px;
+    background: transparent;
+    z-index: 5;
 }
 
 .profile-bottom strong {
-    display: block;
-    font-size: 14px;
     color: #ffffff;
+    display: block;
 }
 
 .profile-bottom small {
+    color: #c5cce0;
     display: block;
-    font-size: 11px;
-    color: var(--muted);
     margin-top: 5px;
-}
-
-.profile-arrow {
-    flex-shrink: 0;
 }
 
