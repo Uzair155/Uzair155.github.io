@@ -150,3 +150,47 @@ a.wa {
         height: 30px !important;
     }
 }
+
+
+
+/* Mobile responsive layout fix */
+@media screen and (max-width: 650px) {
+    html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    .wrap {
+        width: calc(100% - 32px);
+        max-width: 520px;
+    }
+
+    .hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .hero-copy,
+    .hero-visual {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .wa {
+        display: grid !important;
+        position: fixed !important;
+        width: 58px !important;
+        height: 58px !important;
+        right: 16px !important;
+        bottom: 20px !important;
+        z-index: 99999 !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+
+    .projects-grid,
+    .about-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
